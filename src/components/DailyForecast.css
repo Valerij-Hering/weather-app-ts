@@ -1,0 +1,110 @@
+.containerDaysWeather {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: baseline;
+    width: 100%;
+    background: var(--background-color);
+    color: var(--text-color);
+    border-radius: 10px;
+}
+
+.containerDaysWeather-header {
+    font-size: 16px;
+    color: #aecef7;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    padding: 16px 0;
+}
+
+.showWeatherDaily {
+    width: 100%;
+}
+
+.subContainerWeatherHeader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+    margin-top: 5px;
+    color: var(--text-color);
+    width: 85%;
+}
+
+.dayOfTheWeek {
+    display: flex;
+    align-items: center;
+}
+
+.DaysWeatheTemperatur {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+
+.DaysWeatheTemperatur-night-temp{
+    color: #ffffff80;
+}
+
+.daily-pop {
+    margin: 0;
+    padding: 0;
+    margin-top: 0px;
+    font-size: 15px;
+    color: #50e9ff;
+    margin-left: 2px;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.DaysWeatheTemperatur {
+    text-align: end;
+}
+
+.subContainerDaysWeather {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    position: relative;
+    padding: 3px;
+    border-top: #ffffff74 0.1px solid;
+    color: var(--text-color);
+    font-size: 18px;
+    width: 100%;
+    font-size: 15px;
+    height: 65px;
+}
+
+.border {
+    border: none;
+}
+
+.boxDaily {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.scrollIcon-gif2 {
+    width: 19px;
+    
+}
+
+
+.section-wind_pressure {
+    width: 100%;
+    display: flex;
+    gap: 5px;
+    margin-right: auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.subcontainer-wind_pressure {
+    display: flex;
+    gap: 5px;
+}

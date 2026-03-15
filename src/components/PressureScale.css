@@ -1,0 +1,99 @@
+.section-pressure {
+    width: 100%;
+    padding: 10px;
+    padding-top: 0;
+    margin-top: 0;
+    background-color: var(--background-color);
+    border-radius: 10px;
+    grid-row: 3/4;
+    grid-row: 1/2;
+    position: relative;
+}
+
+.info-header {
+    color: var(--text-color);
+    font-size: 15px;
+    padding: 10px 0;
+    margin: 0;
+    color: rgb(174, 206, 247);
+}
+
+.pressure-contaier {
+    min-width: 150px;
+    min-height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(/src/Images/Pressure.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-color: var(--background-color);
+    position: relative;
+}
+
+.pressure-arow {
+    position: absolute;
+    width: 140px;
+    height: 2.5px;
+    background-color: rgba(255, 255, 255, 0);
+    transform: rotate(0deg);
+    transform-origin: bottom;
+}
+
+.pressure-arow-visible {
+    margin-bottom: auto;
+    width: 18.5px;
+    height: 2.5px;
+    background-color: white;
+    border-radius: 1px;
+    color: var(--text-color);
+    font-size: 20px;
+}
+
+.pressure-info-box {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+    font-size: 20px;
+    background-color: rgba(255, 255, 255, 0.144);
+    border-radius: 50%;
+}
+
+.span-hPa {
+    font-size: 12px;
+}
+
+.pressure-info-box-lowHeigh {
+    display: flex;
+    position: absolute;
+    color: var(--text-color);
+    font-size: 12px;
+    bottom: 5.5px;
+    gap: 38px;
+}
+
+@media all and (max-width: 1150px) {
+    .section-pressure {
+        grid-column: 1/4;
+        grid-row: 2/3;
+    }
+}
+
+@media all and (max-width: 640px) {
+    .section-pressure {
+        grid-column: 1/4;
+        grid-row: 2/3;
+    }
+}
+
+@media all and (max-width: 350px) {
+    .section-pressure {
+        grid-column: 1/8;
+        grid-row: 2/3;
+    }
+}

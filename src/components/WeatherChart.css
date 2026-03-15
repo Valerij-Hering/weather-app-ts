@@ -1,0 +1,10 @@
+
+.weatherChart {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    z-index: 1000;
+    border-radius: 5px;
+    border: 1px solid #9091a6d7;
+    color: #46556e;
+}

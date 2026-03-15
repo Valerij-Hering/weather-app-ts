@@ -1,0 +1,42 @@
+.container-visibility {
+    background-color: var(--background-color);
+    border-radius: 10px;
+    color: var(--text-color);
+    padding: 10px;
+    box-sizing: border-box;
+    grid-column: 5/6;
+    grid-row: 1/2;
+    margin: 0;
+}
+
+.visibality-par {
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.visibality-par img {
+    width: 19px;
+}
+
+@media all and (max-width: 1150px) {
+    .container-visibility {
+        grid-column: 1/4;
+        grid-row: 3/4;
+    }
+}
+
+@media all and (max-width: 640px) {
+    .container-visibility {
+        grid-column: 1/4;
+        grid-row: 3/4;
+    }
+}
+
+@media all and (max-width: 350px) {
+    .container-visibility {
+        grid-column: 1/8;
+        grid-row: 4/5;
+    }
+}

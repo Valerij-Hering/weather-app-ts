@@ -1,0 +1,65 @@
+
+
+.virtual-keyboard {
+    width: 100%; /* Устанавливаем ширину на 100%, чтобы она занимала всю доступную ширину */
+    max-width: 600px; /* Ограничиваем максимальную ширину */
+    display: flex;
+    flex-direction: column;
+    background-color: #ededed;
+    padding: 3px; /* Немного отступа для красоты */
+    box-sizing: border-box; /* Учитывать паддинги в общей ширине */
+    gap: 3px;
+    border-radius: 5px;
+}
+
+.keyboard-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+.keyboard-key {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    height: 40px;
+    background: #ffffff;
+    color: #525d74;
+    border: none;
+    border-radius: 5px;
+    border-bottom: 1px solid #b5b5b5;
+    box-shadow: 0 0 3px -1px rgba(0, 0, 0, .3);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    font-size: 15px;
+}
+
+.keyboard-key:active {
+    background-color: rgb(239, 239, 239);
+}
+
+.lang-key,
+.enter-key,
+.caps-key {
+    padding: 0px 20px;
+    height: 40px;
+}
+
+.lang-key {
+    flex: 0;
+}
+
+.caps-key.active, .shift-key.active {
+    background-color: #57ce85; /* Зелёный фон для активного состояния */
+    color: white; /* Белый текст */
+}
+
+@media all and (max-width: 500px) {
+
+}

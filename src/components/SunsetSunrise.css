@@ -1,0 +1,51 @@
+.container-sunsetSunrise {
+    background-color: var(--background-color);
+    border-radius: 10px;
+    color: var(--text-color);
+    padding: 10px;
+    box-sizing: border-box;
+    grid-column: 6/7;
+    grid-row: 1/2;
+    margin: 0;
+}
+
+.container-info-header {
+    display: flex;
+    gap: 5px;
+    margin: 0px;
+    padding: 0px;
+}
+
+.subcontainer-sunsetSunrise {
+    display: flex;
+    gap: 5px;
+}
+
+.subcontainer-sunsetSunrise img {
+    width: 20px;
+}
+
+.subcontainer-sunsetSunrise p {
+    font-size: 25px;
+}
+
+@media all and (max-width: 1150px) {
+    .container-sunsetSunrise {
+        grid-column: 4/8;
+        grid-row: 3/4;
+    }
+}
+
+@media all and (max-width: 640px) {
+    .container-sunsetSunrise {
+        grid-column: 4/8;
+        grid-row: 3/4;
+    }
+}
+
+@media all and (max-width: 350px) {
+    .container-sunsetSunrise {
+        grid-column: 1/8;
+        grid-row: 4/5;
+    }
+}

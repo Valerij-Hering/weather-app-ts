@@ -1,0 +1,107 @@
+.weather-info {
+    background-size: 100%;
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    position: relative;
+    background-color: rgba(255, 255, 255, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 1/3;
+    color: #344768;
+}
+
+.weather-info hr {
+    width: 0px;
+    border: 1px solid #52607ea2;
+    height: 85%;
+}
+
+.weather-icon-header {
+    position: absolute;
+    top: -30px;
+    width: 170px;
+    z-index: 1;
+}
+
+.icon_3d {
+    width: 300px ;
+    margin-top: -50px;
+}
+
+.weather-info-box1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    z-index: 0;
+}
+
+.weather-info-box2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.weather-info-city {
+    font-weight: 700;
+    font-size: 27px;
+    margin: 0;
+    margin-bottom: 10px;
+    color: #1b2d4a;
+    color: #007aff;
+}
+
+.weather-info-temp {
+    font-size: 100px;
+    padding: 0;
+    margin: 0px 10px;
+    color: #1b2d4a;
+    color: #007aff;
+    z-index: 1;
+}
+
+.degree-symbol {
+    font-size: 60px;
+    vertical-align: top;
+}
+
+.weather-info-discr {
+    margin: 0;
+    margin-bottom: 3px;
+    color: #344768;
+    /* color: #52607e; */
+    font-size: 14px;
+    z-index: 2;
+}
+
+.description {
+    margin-top:-10px;
+    padding: 0;
+}
+
+@media all and (max-width: 1150px) {
+    .container-weather_info-input {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media all and (max-width: 365px) {
+    .weather-info{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: unset;
+    }
+
+    .weather-info hr {
+        width: 100%;
+        border: 1px solid #52607eae;
+        height: 2px;
+    }
+}
